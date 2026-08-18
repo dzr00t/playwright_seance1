@@ -1,0 +1,23 @@
+pipeline {
+    agent {
+        docker{
+            image 'mcr.microsoft.com/playwright:v1.62.1-jammy'
+            args '--entrypoint='
+        }
+    }
+
+    stages {
+        stage('instalation dependance') {
+            steps {
+                sh 'npm install'
+            }
+        }
+
+
+            stage('lancement de test') {
+            steps {
+                sh 'npm install'
+            }
+        }
+    }
+}
