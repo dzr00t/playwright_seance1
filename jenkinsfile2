@@ -1,29 +1,4 @@
 
-
-Aller au contenu
-Utiliser Gmail avec un lecteur d'écran
-1 sur 4 143
-git
-Boîte de réception
-
-Testeur QA
-Pièces jointes
-17 août 2026 15:02 (il y a 2 jours)
- 
-
-Testeur QA <testeurqa030@gmail.com>
-Pièces jointes
-09:59 (il y a 16 minutes)
-À kechadifarid10, cherat.fatma, ferroudjazibani07, benamaryedir1999, moi, bahaeeddineabbassi, gharbiyasmine09, adamelalami27
-
-Ce message semble être en anglais
-
-
-Le lun. 17 août 2026 à 15:02, Testeur QA <testeurqa030@gmail.com> a écrit :
-
-
- Une pièce jointe
-  •  Analysé par Gmail
 pipeline{
     agent any
     parameters{
@@ -37,7 +12,7 @@ pipeline{
         stage('global stage'){
             agent{
                 docker{
-                    image 'mcr.microsoft.com/playwright:v1.59.1-noble'
+                    image 'mcr.microsoft.com/playwright:v1.62.1-jammy'
                     args '-u root --entrypoint='
                 }
             }
